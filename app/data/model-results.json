@@ -1,0 +1,830 @@
+{
+  "ticker": "AAPL",
+  "generatedAt": "2026-09-03T17:09:28.572463+00:00",
+  "dataset": {
+    "source": "Plotly public datasets: finance-charts-apple.csv",
+    "sourceUrl": "https://github.com/plotly/datasets/blob/master/finance-charts-apple.csv",
+    "upstream": "Historical Apple OHLCV market data",
+    "start": "2015-02-17",
+    "end": "2017-02-16",
+    "rows": 506
+  },
+  "split": {
+    "strategy": "Chronological 80/20 split; no shuffle",
+    "trainSize": 388,
+    "testSize": 98,
+    "trainStart": "2015-03-16",
+    "trainEnd": "2016-09-26",
+    "testStart": "2016-09-27",
+    "testEnd": "2017-02-15"
+  },
+  "model": {
+    "accuracy": 0.4184,
+    "precision": 0.4762,
+    "recall": 0.1786,
+    "f1": 0.2597,
+    "confusionMatrix": [
+      [
+        31,
+        11
+      ],
+      [
+        46,
+        10
+      ]
+    ]
+  },
+  "baseline": {
+    "accuracy": 0.5204,
+    "precision": 0.5789,
+    "recall": 0.5893,
+    "f1": 0.5841,
+    "confusionMatrix": [
+      [
+        18,
+        24
+      ],
+      [
+        23,
+        33
+      ]
+    ],
+    "name": "Tomorrow follows today's direction"
+  },
+  "prediction": {
+    "direction": "DOWN",
+    "upProbability": 0.3528,
+    "confidence": 0.6472,
+    "asOf": "2017-02-15"
+  },
+  "featureImportance": [
+    {
+      "feature": "previous_close",
+      "importance": 0.0985
+    },
+    {
+      "feature": "lag_return_3",
+      "importance": 0.0937
+    },
+    {
+      "feature": "lag_return_2",
+      "importance": 0.0922
+    },
+    {
+      "feature": "volatility_10",
+      "importance": 0.0764
+    },
+    {
+      "feature": "high_low_range",
+      "importance": 0.0754
+    },
+    {
+      "feature": "price_to_sma_5",
+      "importance": 0.0729
+    },
+    {
+      "feature": "price_to_sma_20",
+      "importance": 0.0671
+    },
+    {
+      "feature": "lag_return_1",
+      "importance": 0.0659
+    },
+    {
+      "feature": "return_5",
+      "importance": 0.0638
+    },
+    {
+      "feature": "volume_pct_change",
+      "importance": 0.0619
+    },
+    {
+      "feature": "return_10",
+      "importance": 0.0615
+    },
+    {
+      "feature": "rsi_14",
+      "importance": 0.0614
+    },
+    {
+      "feature": "daily_return",
+      "importance": 0.0592
+    },
+    {
+      "feature": "price_to_sma_10",
+      "importance": 0.0502
+    }
+  ],
+  "history": [
+    {
+      "date": "2016-08-26",
+      "close": 106.94,
+      "volume": 27766300
+    },
+    {
+      "date": "2016-08-29",
+      "close": 106.82,
+      "volume": 24970300
+    },
+    {
+      "date": "2016-08-30",
+      "close": 106.0,
+      "volume": 24863900
+    },
+    {
+      "date": "2016-08-31",
+      "close": 106.1,
+      "volume": 29662400
+    },
+    {
+      "date": "2016-09-01",
+      "close": 106.73,
+      "volume": 26701500
+    },
+    {
+      "date": "2016-09-02",
+      "close": 107.73,
+      "volume": 26802500
+    },
+    {
+      "date": "2016-09-06",
+      "close": 107.7,
+      "volume": 26880400
+    },
+    {
+      "date": "2016-09-07",
+      "close": 108.36,
+      "volume": 42364300
+    },
+    {
+      "date": "2016-09-08",
+      "close": 105.52,
+      "volume": 53002000
+    },
+    {
+      "date": "2016-09-09",
+      "close": 103.13,
+      "volume": 46557000
+    },
+    {
+      "date": "2016-09-12",
+      "close": 105.44,
+      "volume": 45292800
+    },
+    {
+      "date": "2016-09-13",
+      "close": 107.95,
+      "volume": 62176200
+    },
+    {
+      "date": "2016-09-14",
+      "close": 111.77,
+      "volume": 110888700
+    },
+    {
+      "date": "2016-09-15",
+      "close": 115.57,
+      "volume": 89983600
+    },
+    {
+      "date": "2016-09-16",
+      "close": 114.92,
+      "volume": 79886900
+    },
+    {
+      "date": "2016-09-19",
+      "close": 113.58,
+      "volume": 47023000
+    },
+    {
+      "date": "2016-09-20",
+      "close": 113.57,
+      "volume": 34514300
+    },
+    {
+      "date": "2016-09-21",
+      "close": 113.55,
+      "volume": 36003200
+    },
+    {
+      "date": "2016-09-22",
+      "close": 114.62,
+      "volume": 31074000
+    },
+    {
+      "date": "2016-09-23",
+      "close": 112.71,
+      "volume": 52481200
+    },
+    {
+      "date": "2016-09-26",
+      "close": 112.88,
+      "volume": 29869400
+    },
+    {
+      "date": "2016-09-27",
+      "close": 113.09,
+      "volume": 24607400
+    },
+    {
+      "date": "2016-09-28",
+      "close": 113.95,
+      "volume": 29641100
+    },
+    {
+      "date": "2016-09-29",
+      "close": 112.18,
+      "volume": 35887000
+    },
+    {
+      "date": "2016-09-30",
+      "close": 113.05,
+      "volume": 36379100
+    },
+    {
+      "date": "2016-10-03",
+      "close": 112.52,
+      "volume": 21701800
+    },
+    {
+      "date": "2016-10-04",
+      "close": 113.0,
+      "volume": 29736800
+    },
+    {
+      "date": "2016-10-05",
+      "close": 113.05,
+      "volume": 21453100
+    },
+    {
+      "date": "2016-10-06",
+      "close": 113.89,
+      "volume": 28779300
+    },
+    {
+      "date": "2016-10-07",
+      "close": 114.06,
+      "volume": 24358400
+    },
+    {
+      "date": "2016-10-10",
+      "close": 116.05,
+      "volume": 36236000
+    },
+    {
+      "date": "2016-10-11",
+      "close": 116.3,
+      "volume": 64041000
+    },
+    {
+      "date": "2016-10-12",
+      "close": 117.34,
+      "volume": 37586800
+    },
+    {
+      "date": "2016-10-13",
+      "close": 116.98,
+      "volume": 35192400
+    },
+    {
+      "date": "2016-10-14",
+      "close": 117.63,
+      "volume": 35652200
+    },
+    {
+      "date": "2016-10-17",
+      "close": 117.55,
+      "volume": 23624900
+    },
+    {
+      "date": "2016-10-18",
+      "close": 117.47,
+      "volume": 24553500
+    },
+    {
+      "date": "2016-10-19",
+      "close": 117.12,
+      "volume": 20034600
+    },
+    {
+      "date": "2016-10-20",
+      "close": 117.06,
+      "volume": 24125800
+    },
+    {
+      "date": "2016-10-21",
+      "close": 116.6,
+      "volume": 23192700
+    },
+    {
+      "date": "2016-10-24",
+      "close": 117.65,
+      "volume": 23538700
+    },
+    {
+      "date": "2016-10-25",
+      "close": 118.25,
+      "volume": 48129000
+    },
+    {
+      "date": "2016-10-26",
+      "close": 115.59,
+      "volume": 66134200
+    },
+    {
+      "date": "2016-10-27",
+      "close": 114.48,
+      "volume": 34562000
+    },
+    {
+      "date": "2016-10-28",
+      "close": 113.72,
+      "volume": 37861700
+    },
+    {
+      "date": "2016-10-31",
+      "close": 113.54,
+      "volume": 26419400
+    },
+    {
+      "date": "2016-11-01",
+      "close": 111.49,
+      "volume": 43825800
+    },
+    {
+      "date": "2016-11-02",
+      "close": 111.59,
+      "volume": 28331700
+    },
+    {
+      "date": "2016-11-03",
+      "close": 109.83,
+      "volume": 26932600
+    },
+    {
+      "date": "2016-11-04",
+      "close": 108.84,
+      "volume": 30837000
+    },
+    {
+      "date": "2016-11-07",
+      "close": 110.41,
+      "volume": 32560000
+    },
+    {
+      "date": "2016-11-08",
+      "close": 111.06,
+      "volume": 24054500
+    },
+    {
+      "date": "2016-11-09",
+      "close": 110.88,
+      "volume": 59176400
+    },
+    {
+      "date": "2016-11-10",
+      "close": 107.79,
+      "volume": 57134500
+    },
+    {
+      "date": "2016-11-11",
+      "close": 108.43,
+      "volume": 34143900
+    },
+    {
+      "date": "2016-11-14",
+      "close": 105.71,
+      "volume": 51175500
+    },
+    {
+      "date": "2016-11-15",
+      "close": 107.11,
+      "volume": 32264500
+    },
+    {
+      "date": "2016-11-16",
+      "close": 109.99,
+      "volume": 58840500
+    },
+    {
+      "date": "2016-11-17",
+      "close": 109.95,
+      "volume": 27632000
+    },
+    {
+      "date": "2016-11-18",
+      "close": 110.06,
+      "volume": 28428900
+    },
+    {
+      "date": "2016-11-21",
+      "close": 111.73,
+      "volume": 29264600
+    },
+    {
+      "date": "2016-11-22",
+      "close": 111.8,
+      "volume": 25965500
+    },
+    {
+      "date": "2016-11-23",
+      "close": 111.23,
+      "volume": 27426400
+    },
+    {
+      "date": "2016-11-25",
+      "close": 111.79,
+      "volume": 11475900
+    },
+    {
+      "date": "2016-11-28",
+      "close": 111.57,
+      "volume": 27194000
+    },
+    {
+      "date": "2016-11-29",
+      "close": 111.46,
+      "volume": 28528800
+    },
+    {
+      "date": "2016-11-30",
+      "close": 110.52,
+      "volume": 36162300
+    },
+    {
+      "date": "2016-12-01",
+      "close": 109.49,
+      "volume": 37086900
+    },
+    {
+      "date": "2016-12-02",
+      "close": 109.9,
+      "volume": 26528000
+    },
+    {
+      "date": "2016-12-05",
+      "close": 109.11,
+      "volume": 34324500
+    },
+    {
+      "date": "2016-12-06",
+      "close": 109.95,
+      "volume": 26195500
+    },
+    {
+      "date": "2016-12-07",
+      "close": 111.03,
+      "volume": 29998700
+    },
+    {
+      "date": "2016-12-08",
+      "close": 112.12,
+      "volume": 27068300
+    },
+    {
+      "date": "2016-12-09",
+      "close": 113.95,
+      "volume": 34402600
+    },
+    {
+      "date": "2016-12-12",
+      "close": 113.3,
+      "volume": 26374400
+    },
+    {
+      "date": "2016-12-13",
+      "close": 115.19,
+      "volume": 43733800
+    },
+    {
+      "date": "2016-12-14",
+      "close": 115.19,
+      "volume": 34031800
+    },
+    {
+      "date": "2016-12-15",
+      "close": 115.82,
+      "volume": 46524500
+    },
+    {
+      "date": "2016-12-16",
+      "close": 115.97,
+      "volume": 44351100
+    },
+    {
+      "date": "2016-12-19",
+      "close": 116.64,
+      "volume": 27779400
+    },
+    {
+      "date": "2016-12-20",
+      "close": 116.95,
+      "volume": 21425000
+    },
+    {
+      "date": "2016-12-21",
+      "close": 117.06,
+      "volume": 23783200
+    },
+    {
+      "date": "2016-12-22",
+      "close": 116.29,
+      "volume": 26085900
+    },
+    {
+      "date": "2016-12-23",
+      "close": 116.52,
+      "volume": 14249500
+    },
+    {
+      "date": "2016-12-27",
+      "close": 117.26,
+      "volume": 18296900
+    },
+    {
+      "date": "2016-12-28",
+      "close": 116.76,
+      "volume": 20905900
+    },
+    {
+      "date": "2016-12-29",
+      "close": 116.73,
+      "volume": 15039500
+    },
+    {
+      "date": "2016-12-30",
+      "close": 115.82,
+      "volume": 30586300
+    },
+    {
+      "date": "2017-01-03",
+      "close": 116.15,
+      "volume": 28781900
+    },
+    {
+      "date": "2017-01-04",
+      "close": 116.02,
+      "volume": 21118100
+    },
+    {
+      "date": "2017-01-05",
+      "close": 116.61,
+      "volume": 22193600
+    },
+    {
+      "date": "2017-01-06",
+      "close": 117.91,
+      "volume": 31751900
+    },
+    {
+      "date": "2017-01-09",
+      "close": 118.99,
+      "volume": 33387600
+    },
+    {
+      "date": "2017-01-10",
+      "close": 119.11,
+      "volume": 24462100
+    },
+    {
+      "date": "2017-01-11",
+      "close": 119.75,
+      "volume": 27588600
+    },
+    {
+      "date": "2017-01-12",
+      "close": 119.25,
+      "volume": 27086200
+    },
+    {
+      "date": "2017-01-13",
+      "close": 119.04,
+      "volume": 26111900
+    },
+    {
+      "date": "2017-01-17",
+      "close": 120.0,
+      "volume": 34439800
+    },
+    {
+      "date": "2017-01-18",
+      "close": 119.99,
+      "volume": 23713000
+    },
+    {
+      "date": "2017-01-19",
+      "close": 119.78,
+      "volume": 25597300
+    },
+    {
+      "date": "2017-01-20",
+      "close": 120.0,
+      "volume": 32597900
+    },
+    {
+      "date": "2017-01-23",
+      "close": 120.08,
+      "volume": 22050200
+    },
+    {
+      "date": "2017-01-24",
+      "close": 119.97,
+      "volume": 23211000
+    },
+    {
+      "date": "2017-01-25",
+      "close": 121.88,
+      "volume": 32377600
+    },
+    {
+      "date": "2017-01-26",
+      "close": 121.94,
+      "volume": 26337600
+    },
+    {
+      "date": "2017-01-27",
+      "close": 121.95,
+      "volume": 20562900
+    },
+    {
+      "date": "2017-01-30",
+      "close": 121.63,
+      "volume": 30377500
+    },
+    {
+      "date": "2017-01-31",
+      "close": 121.35,
+      "volume": 49201000
+    },
+    {
+      "date": "2017-02-01",
+      "close": 128.75,
+      "volume": 111985000
+    },
+    {
+      "date": "2017-02-02",
+      "close": 128.53,
+      "volume": 33710400
+    },
+    {
+      "date": "2017-02-03",
+      "close": 129.08,
+      "volume": 24507300
+    },
+    {
+      "date": "2017-02-06",
+      "close": 130.29,
+      "volume": 26845900
+    },
+    {
+      "date": "2017-02-07",
+      "close": 131.53,
+      "volume": 38183800
+    },
+    {
+      "date": "2017-02-08",
+      "close": 132.04,
+      "volume": 23004100
+    },
+    {
+      "date": "2017-02-09",
+      "close": 132.42,
+      "volume": 28349900
+    },
+    {
+      "date": "2017-02-10",
+      "close": 132.12,
+      "volume": 20065500
+    },
+    {
+      "date": "2017-02-13",
+      "close": 133.29,
+      "volume": 23035400
+    },
+    {
+      "date": "2017-02-14",
+      "close": 135.02,
+      "volume": 32815500
+    },
+    {
+      "date": "2017-02-15",
+      "close": 135.51,
+      "volume": 35501600
+    },
+    {
+      "date": "2017-02-16",
+      "close": 135.35,
+      "volume": 22118000
+    }
+  ],
+  "recent": [
+    {
+      "date": "2017-01-31",
+      "close": 121.35,
+      "dailyReturn": -0.23,
+      "sma5": 121.75,
+      "sma20": 119.57,
+      "rsi": 70.3,
+      "volatility": 0.54
+    },
+    {
+      "date": "2017-02-01",
+      "close": 128.75,
+      "dailyReturn": 6.1,
+      "sma5": 123.12,
+      "sma20": 120.2,
+      "rsi": 86.6,
+      "volatility": 1.96
+    },
+    {
+      "date": "2017-02-02",
+      "close": 128.53,
+      "dailyReturn": -0.17,
+      "sma5": 124.44,
+      "sma20": 120.83,
+      "rsi": 88.7,
+      "volatility": 1.96
+    },
+    {
+      "date": "2017-02-03",
+      "close": 129.08,
+      "dailyReturn": 0.43,
+      "sma5": 125.87,
+      "sma20": 121.45,
+      "rsi": 90.7,
+      "volatility": 1.96
+    },
+    {
+      "date": "2017-02-06",
+      "close": 130.29,
+      "dailyReturn": 0.94,
+      "sma5": 127.6,
+      "sma20": 122.07,
+      "rsi": 90.9,
+      "volatility": 1.94
+    },
+    {
+      "date": "2017-02-07",
+      "close": 131.53,
+      "dailyReturn": 0.95,
+      "sma5": 129.64,
+      "sma20": 122.69,
+      "rsi": 91.8,
+      "volatility": 1.91
+    },
+    {
+      "date": "2017-02-08",
+      "close": 132.04,
+      "dailyReturn": 0.39,
+      "sma5": 130.29,
+      "sma20": 123.34,
+      "rsi": 93.4,
+      "volatility": 1.91
+    },
+    {
+      "date": "2017-02-09",
+      "close": 132.42,
+      "dailyReturn": 0.29,
+      "sma5": 131.07,
+      "sma20": 123.97,
+      "rsi": 93.5,
+      "volatility": 1.9
+    },
+    {
+      "date": "2017-02-10",
+      "close": 132.12,
+      "dailyReturn": -0.23,
+      "sma5": 131.68,
+      "sma20": 124.62,
+      "rsi": 91.5,
+      "volatility": 1.91
+    },
+    {
+      "date": "2017-02-13",
+      "close": 133.29,
+      "dailyReturn": 0.89,
+      "sma5": 132.28,
+      "sma20": 125.33,
+      "rsi": 92.8,
+      "volatility": 1.87
+    },
+    {
+      "date": "2017-02-14",
+      "close": 135.02,
+      "dailyReturn": 1.3,
+      "sma5": 132.98,
+      "sma20": 126.08,
+      "rsi": 92.7,
+      "volatility": 1.83
+    },
+    {
+      "date": "2017-02-15",
+      "close": 135.51,
+      "dailyReturn": 0.36,
+      "sma5": 133.67,
+      "sma20": 126.86,
+      "rsi": 92.9,
+      "volatility": 0.5
+    }
+  ]
+}
