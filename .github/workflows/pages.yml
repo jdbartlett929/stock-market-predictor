@@ -1,0 +1,37 @@
+name: Publish browser demo
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Build the static snapshot dashboard
+        env:
+          PROJECT_PAGES: "1"
+        run: |
+          mv app/api/predict/route.ts "$RUNNER_TEMP/predict-route.ts"
+          npm run build
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: out
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4

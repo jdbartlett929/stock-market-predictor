@@ -33,6 +33,11 @@ export default function Home() {
   const changePercent = change / selected[0].close * 100;
   const maxImportance = Math.max(...results.featureImportance.map(item => item.importance), .001);
   async function runPrediction() {
+    if (process.env.NEXT_PUBLIC_PREDICTION_SNAPSHOT === "1") {
+      setError("");
+      setPrediction(results.prediction);
+      return;
+    }
     setLoading(true); setError("");
     try {
       const response = await fetch("/api/predict?ticker=AAPL");
